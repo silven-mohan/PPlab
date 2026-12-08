@@ -21,4 +21,5 @@ POM = float(input("Enter the percentage of your marks: "))
 
 printDetails(name, age, branch, POM)
 printDetails(name = 'Silven', branch = 'ECE');
-printDetails(age = 23, 'Silven')
+# SyntaxError: positional argument follows keyword argument (commented out so the file runs)
+# printDetails(age = 23, 'Silven')
